@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-spa-portfolio/static/css/main.cd65d490.css",
+    "main.js": "/react-spa-portfolio/static/js/main.1ed0cd03.js",
+    "index.html": "/react-spa-portfolio/index.html",
+    "main.cd65d490.css.map": "/react-spa-portfolio/static/css/main.cd65d490.css.map",
+    "main.1ed0cd03.js.map": "/react-spa-portfolio/static/js/main.1ed0cd03.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cd65d490.css",
+    "static/js/main.1ed0cd03.js"
+  ]
+}
